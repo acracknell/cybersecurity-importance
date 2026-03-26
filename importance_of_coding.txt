@@ -2,3 +2,4 @@ Why coding is important for cybersecurity:
 - Automating security tasks with scripts and programs
 - developing secure applications to reduce vulnerabilities
 - Writing and analyzing malware code to understand threats.
+-Writing secure code helps in defending against injection attacks
