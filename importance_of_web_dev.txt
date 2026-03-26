@@ -1,0 +1,4 @@
+Why web development is important for cybersecurity:
+securing web applications from attacks like XSS and SQL injection
+Understanding the security aspects of modern web frameworks
+ensuring secure development practices to prevent breaches
